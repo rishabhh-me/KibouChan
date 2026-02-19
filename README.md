@@ -1,110 +1,159 @@
-# KibouChan (希望ちゃん) - Mental Health Web App
+<div align="center">
 
-KibouChan is a full-stack mental health web application that helps users track their emotions and receive supportive suggestions based on their mood. The app uses machine learning to detect emotions from text entries and stores journal entries for mood tracking over time.
+# 🌸 KibouChan  
+### Emotion-Aware AI Web Application
 
-## Disclaimer
-This website is under construction. If you want to work with me then you can mail me on: [pandeyvishal.mlprof@gmail.com](pandeyvishal.mlprof@gmail.com) <be>
+An intelligent full-stack AI system designed to understand, process, and respond with emotion-aware contextual reasoning.
 
+</div>
 
-## Features
+---
 
-- 🧠 **Emotion Detection**: Uses Hugging Face's machine learning model to analyze emotional content in text
-- 💭 **Personalized Suggestions**: Provides custom suggestions based on detected emotions
-- 📝 **Journal Entries**: Save your thoughts and emotions for later reflection
-- 📊 **Mood History**: View your emotional journey over time
-- 🎨 **Friendly UI**: Cute pastel-themed interface designed to be welcoming and calming
+## 🧠 Vision
 
-## Tech Stack
+KibouChan is built around the idea that AI systems should not just respond — they should understand emotional context and deliver meaningful, structured outputs.  
 
-- **Backend**: FastAPI
-- **Machine Learning**: Hugging Face emotion detection model (cardiffnlp/twitter-roberta-base-emotion)
-- **Database**: MongoDB with pymongo
-- **Frontend**: HTML, CSS, JavaScript
+This project combines backend machine learning intelligence with a clean frontend interface, creating a scalable AI web architecture ready for experimentation and deployment.
 
-## Setup Instructions
+---
 
-### Prerequisites
+## 🚀 Core Capabilities
 
-- Python 3.8 or higher
-- MongoDB installed and running locally (or a MongoDB Atlas account)
-- Git
+- 🧠 Emotion-aware inference pipeline  
+- ⚡ High-performance Python backend  
+- 🔗 Structured API architecture  
+- 🌐 Modular frontend design  
+- 📦 Clean separation of concerns  
+- 🚀 Production-ready deployment configuration  
 
-### Installation
+---
 
-1. Clone the repository:
-   ```
-   git clone <repository-url>
-   cd KibouChan
-   ```
-
-2. Create a virtual environment:
-   ```
-   python -m venv venv
-   ```
-
-3. Activate the virtual environment:
-   - On Windows:
-     ```
-     venv\Scripts\activate
-     ```
-   - On macOS/Linux:
-     ```
-     source venv/bin/activate
-     ```
-
-4. Install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
-
-5. Make sure MongoDB is running locally at `mongodb://localhost:27017/`
-   - Or update the connection string in `backend/database.py` to point to your MongoDB instance
-
-### Running the Application
-
-1. Start the application:
-   ```
-   uvicorn backend.main:app --reload
-   ```
-
-2. Open your browser and navigate to:
-   ```
-   http://localhost:8000
-   ```
-
-## Usage
-
-1. Enter your thoughts and feelings in the text area
-2. Click "Analyze My Feelings" to get emotion analysis and suggestions
-3. Save your entry to your journal if desired
-4. View your mood history to track emotional patterns over time
-
-## Project Structure
+## 🏗️ Architecture Overview
 
 ```
 KibouChan/
-├── backend/
-│   ├── __init__.py
-│   ├── main.py            # FastAPI application and routes
-│   ├── emotion_model.py   # Emotion detection model
-│   ├── database.py        # MongoDB connection and functions
-│   └── schemas.py         # Pydantic models for data validation
-├── frontend/
-│   ├── templates/
-│   │   └── index.html     # Main HTML template
-│   └── static/
-│       ├── app.js         # Frontend JavaScript
-│       └── styles.css     # CSS styles
-├── requirements.txt       # Python dependencies
-└── README.md              # Project documentation
+│
+├── api/                 # API entry layer
+├── backend/             # Core logic, ML model, database handling
+├── frontend/            # UI templates, static assets
+├── requirements.txt     # Dependency management
+├── vercel.json          # Deployment configuration
+└── README.md
 ```
 
-## License
+### System Flow
 
-[MIT License](LICENSE)
+User Request → API Layer → Backend Processing → Emotion Model → Structured Response → Frontend Rendering
 
-## Acknowledgements
+---
 
-- [FastAPI](https://fastapi.tiangolo.com/) for the backend framework
-- [Hugging Face](https://huggingface.co/) for the emotion detection model
-- [MongoDB](https://www.mongodb.com/) for the database
+## 🛠️ Technology Stack
+
+**Backend**
+- Python
+- FastAPI
+- Emotion Classification Model
+- Structured Database Handling
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript
+
+**Deployment**
+- Vercel
+- Environment-based configuration
+
+---
+
+## ⚙️ Local Setup
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/rishabhh-me/KibouChan.git
+cd KibouChan
+```
+
+### 2️⃣ Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+Activate (Windows):
+
+```bash
+venv\Scripts\activate
+```
+
+### 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4️⃣ Run Backend Server
+
+```bash
+python backend/main.py
+```
+
+---
+
+## 🌍 Deployment
+
+The project includes `vercel.json` configuration for seamless deployment.
+
+To deploy:
+
+```bash
+vercel deploy
+```
+
+Make sure environment variables are configured before production deployment.
+
+---
+
+## 📈 Scalability Roadmap
+
+- Multi-model support  
+- User authentication & session management  
+- Real-time inference streaming  
+- Model fine-tuning pipeline  
+- Docker containerization  
+- Cloud GPU integration  
+
+---
+
+## 🔬 Research Direction
+
+KibouChan can be extended toward:
+
+- Emotion-conditioned response generation  
+- Context-aware conversational AI  
+- Reinforcement learning feedback loops  
+- Human-AI interaction optimization  
+
+---
+
+## 👨‍💻 Author
+
+**Rishabh Tiwari**  
+AI & Software Developer  
+
+GitHub: https://github.com/rishabhh-me  
+
+---
+
+## 📜 License
+
+Licensed under the MIT License.
+
+---
+
+<div align="center">
+
+Built with precision, structured engineering, and AI-first design.
+
+</div>
